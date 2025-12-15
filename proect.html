@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио проектов | Калоши Екатерина</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e7caa1;
+            color: #333;
+            line-height: 1.5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.85);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #565656;
+            font-size: 32px;
+            margin-bottom: 25px;
+            text-align: center;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ddd;
+        }
+
+        h2 {
+            color: #444;
+            font-size: 24px;
+            margin: 25px 0 15px;
+            padding-left: 10px;
+            border-left: 4px solid #565656;
+        }
+
+        .project-section {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #ccc;
+        }
+
+        .project-section:last-child {
+            border-bottom: none;
+        }
+
+        .images-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .project-image {
+            width: 48%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .project-image:hover {
+            transform: scale(1.02);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .image-single {
+            width: 60%;
+            max-width: 600px;
+        }
+
+        .description {
+            font-size: 16px;
+            color: #555;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+            border-left: 3px solid #e7caa1;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #565656;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            z-index: 100;
+        }
+
+        .back-to-top:hover {
+            background-color: #444;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            color: #444;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 18px;
+        }
+
+        @media (max-width: 768px) {
+            .project-image {
+                width: 100%;
+            }
+            
+            .image-single {
+                width: 100%;
+            }
+            
+            body {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 28px;
+            }
+            
+            h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Портфолио проектов</h1>
+        </div>
+
+        <div class="project-section">
+            <h2>PostgreSQL</h2>
+            <div class="description">
+                Работа с базами данных: создание, написание запросов, администрирование.
+            </div>
+            <div class="images-container">
+                <img src="new/постгре.png" alt="PostgreSQL - структура базы данных" class="project-image" onclick="enlargeImage(this)">
+                <img src="new/постгре2.png" alt="PostgreSQL - примеры запросов" class="project-image" onclick="enlargeImage(this)">
+            </div>
+        </div>
+
+        <div class="project-section">
+            <h2>Excel</h2>
+            <div class="description">
+                Анализ данных, создание диаграмм, работа с формулами и сводными таблицами.
+            </div>
+            <div class="images-container">
+                <img src="new/ex.jpg" alt="Excel - анализ данных" class="project-image" onclick="enlargeImage(this)">
+                <img src="new/ex1.jpg" alt="Excel - диаграммы" class="project-image" onclick="enlargeImage(this)">
+            </div>
+        </div>
+
+        <div class="project-section">
+            <h2>Разработка технического задания</h2>
+            <div class="description">
+                Создание подробного технического задания для IT-проекта.
+            </div>
+            <div class="images-container">
+                <img src="foto/проекты/a4d088e8-9662-43de-8bd7-4979cef7678b.jpg" alt="Техническое задание" class="project-image image-single" onclick="enlargeImage(this)">
+            </div>
+        </div>
+
+        <div class="project-section">
+            <h2>Microsoft Access</h2>
+            <div class="description">
+                Создание баз данных с формами ввода и отчетами.
+            </div>
+            <div class="images-container">
+                <img src="foto/проекты/7b6905dc-516b-4a69-a51e-355f54bbf57f.jpg" alt="Microsoft Access - база данных" class="project-image image-single" onclick="enlargeImage(this)">
+            </div>
+        </div>
+
+        <div class="project-section">
+            <h2>Corel Draw</h2>
+            <div class="description">
+                Создание векторной графики, логотипов и полиграфической продукции.
+            </div>
+            <div class="images-container">
+                <img src="foto/проекты/photo_5316806300404935344_y.jpg" alt="Corel Draw - дизайн 1" class="project-image" onclick="enlargeImage(this)">
+                <img src="foto/проекты/photo_5316806300404935346_y.jpg" alt="Corel Draw - дизайн 2" class="project-image" onclick="enlargeImage(this)">
+                <img src="foto/проекты/photo_5316806300404935347_y.jpg" alt="Corel Draw - дизайн 3" class="project-image" onclick="enlargeImage(this)">
+                <img src="foto/проекты/photo_5316806300404935348_y.jpg" alt="Corel Draw - дизайн 4" class="project-image" onclick="enlargeImage(this)">
+            </div>
+        </div>
+
+        <div class="project-section">
+            <h2>Project Expert</h2>
+            <div class="description">
+                Бизнес-планирование и финансовое моделирование проектов.
+            </div>
+            <div class="images-container">
+                <img src="new/proj.jpg" alt="Project Expert - финансовый анализ" class="project-image image-single" onclick="enlargeImage(this)">
+            </div>
+        </div>
+
+        <div class="project-section">
+            <h2>Python</h2>
+            <div class="description">
+                Программирование на Python для автоматизации задач и анализа данных.
+            </div>
+            <div class="images-container">
+                <img src="new/p.jpg" alt="Python - код 1" class="project-image" onclick="enlargeImage(this)">
+                <img src="new/p1.jpg" alt="Python - код 2" class="project-image" onclick="enlargeImage(this)">
+                <img src="new/p2.jpg" alt="Python - код 3" class="project-image" onclick="enlargeImage(this)">
+                <img src="new/p3.jpg" alt="Python - код 4" class="project-image" onclick="enlargeImage(this)">
+            </div>
+        </div>
+    </div>
+
+    <a href="#" class="back-to-top" id="backToTop">↑</a>
+
+    <script>
+        // Функция для увеличения изображения (как в оригинале)
+        function enlargeImage(imgElement) {
+            if (imgElement.style.transform === 'scale(1.5)') {
+                imgElement.style.transform = 'scale(1)';
+                imgElement.style.zIndex = '1';
+            } else {
+                imgElement.style.transform = 'scale(1.5)';
+                imgElement.style.zIndex = '100';
+            }
+        }
+
+        // Кнопка "Наверх"
+        const backToTopButton = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.style.display = 'flex';
+            } else {
+                backToTopButton.style.display = 'none';
+            }
+        });
+
+        backToTopButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Закрытие увеличенного изображения при клике вне его
+        document.addEventListener('click', function(e) {
+            const images = document.querySelectorAll('.project-image');
+            images.forEach(img => {
+                if (img.style.transform === 'scale(1.5)' && !img.contains(e.target)) {
+                    img.style.transform = 'scale(1)';
+                    img.style.zIndex = '1';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
